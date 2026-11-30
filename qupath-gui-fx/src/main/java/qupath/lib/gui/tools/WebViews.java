@@ -55,6 +55,7 @@ public class WebViews {
 	 */
 	public static WebView create(boolean bindStylesheetToStyle) {
 		var webview = new WebView();
+		webview.getEngine().setJavaScriptEnabled(false);
 		if (bindStylesheetToStyle) {
 			bindUserStylesheetToStyle(webview.getEngine());
 		}
