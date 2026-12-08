@@ -21,6 +21,8 @@
 
 ### Dependency updates
 * Logback 1.5.35
+* Deep Java Library 0.40.0
+* Bioformats 8.5.0
 
 
 ## Version 0.7.0
