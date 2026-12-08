@@ -20,10 +20,12 @@
 * Failure to load files without file extension when using Drag and Drop (https://github.com/qupath/qupath/issues/2250)
 
 ### Dependency updates
-* Logback 1.5.35
-* Deep Java Library 0.40.0
-* Bioformats 8.5.0
-
+* Deep Java Library 0.41.0
+* BioFormats 8.5.0
+* Groovy 5.1.4
+* Logback 1.6.8
+* slf4j 2.0.20
+* guava 33.8.0-jre
 
 ## Version 0.7.0
 
